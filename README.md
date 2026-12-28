@@ -1,6 +1,6 @@
 # Hi, I’m Boh
 
-I study neuroscience at Southeast University. I’m interested in how Alzheimer’s disease affects memory, especially the ability to distinguish similar contexts.
+I study neuroscience at Southeast University. 
 
 **Education** · SWU (2022–2026) → Southeast University (2026–present)
 
